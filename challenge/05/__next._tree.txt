@@ -1,4 +1,3 @@
-:HL["/chess-studio/_next/static/css/d8f36b769e1ef3bb.css","style"]
-:HL["/chess-studio/_next/static/css/286ab47fed9b4b6f.css","style"]
-:HL["/chess-studio/chess-pieces/b-n.png","image"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"challenge","param":null,"prefetchHints":0,"slots":{"children":{"name":"id","param":{"type":"d","key":"05","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"t1dqvw7is80GA48N6_AQw"}
+:HL["/chess-studio/_next/static/css/e5bea7fec45e6a35.css","style"]
+:HL["/chess-studio/_next/static/css/8ccbefe470592989.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"challenge","param":null,"prefetchHints":0,"slots":{"children":{"name":"id","param":{"type":"d","key":"05","siblings":null},"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"RB49dDegUUyXVni6Vg7dn"}

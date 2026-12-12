@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
-2:I[8001,["798","static/chunks/798-478c2ba38963e770.js","8","static/chunks/8-6c18d5c7a172b0c4.js","1","static/chunks/1-bea3af4b29e6ff32.js","140","static/chunks/app/practice/%5Bid%5D/page-b8c8c529ff3b2352.js"],"Table"]
+2:I[8001,["798","static/chunks/798-478c2ba38963e770.js","659","static/chunks/659-80a675e25212656e.js","1","static/chunks/1-c59cda556693f15f.js","140","static/chunks/app/practice/%5Bid%5D/page-711e45fc88f29473.js"],"Table"]
 3:I[484,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":4,"data":{"title":"底线突破","goal":"黑王被自己的兵挡住。连续将军，两步取胜。","fen":"r5k1/5ppp/8/8/8/8/4Q3/4R1K1 w - - 0 1","line":["Qe8+","Rxe8","Rxe8#"]},"level":"入门"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":4,"data":{"title":"底线突破","goal":"黑王被自己的兵挡住。连续将军，两步取胜。","fen":"r5k1/5ppp/8/8/8/8/4Q3/4R1K1 w - - 0 1","line":["Qe8+","Rxe8","Rxe8#"]},"level":"入门"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RB49dDegUUyXVni6Vg7dn"}
 5:null

@@ -2,5 +2,5 @@
 2:I[6571,["798","static/chunks/798-478c2ba38963e770.js","178","static/chunks/app/practice/%5Bid%5D/solution/page-67a202dc539acff5.js"],"Solution"]
 3:I[484,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":9,"exercise":{"title":"三兵突破","level":"进阶","goal":"先推中兵，再牺牲一兵，让 a 兵率先升后。","fen":"8/ppp5/8/PPP5/7k/8/8/7K w - - 0 1","line":["b6","axb6","c6","bxc6","a6","c5","a7","c4","a8=Q"],"explanation":"先把 a7 的黑兵引到 b6，再把 b7 的黑兵引到 c6。这样 a 兵前方和相邻的 b 线上都没有能拦住它的兵。"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":9,"exercise":{"title":"三兵突破","level":"进阶","goal":"先推中兵，再牺牲一兵，让 a 兵率先升后。","fen":"8/ppp5/8/PPP5/7k/8/8/7K w - - 0 1","line":["b6","axb6","c6","bxc6","a6","c5","a7","c4","a8=Q"],"explanation":"先把 a7 的黑兵引到 b6，再把 b7 的黑兵引到 c6。这样 a 兵前方和相邻的 b 线上都没有能拦住它的兵。"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RB49dDegUUyXVni6Vg7dn"}
 5:null

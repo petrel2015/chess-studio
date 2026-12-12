@@ -2,5 +2,5 @@
 2:I[6025,["798","static/chunks/798-478c2ba38963e770.js","375","static/chunks/app/challenge/%5Bid%5D/win/page-f96cd4423563b4a7.js"],"Result"]
 3:I[484,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":3,"title":"角逐到底","fen":"k7/8/8/8/8/8/8/5BNK w - - 0 1","won":true,"envelope":"4415f3162a2c1700efaad8c453072cf4"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":3,"title":"角逐到底","fen":"k7/8/8/8/8/8/8/5BNK w - - 0 1","won":true,"envelope":"4415f3162a2c1700efaad8c453072cf4"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RB49dDegUUyXVni6Vg7dn"}
 5:null

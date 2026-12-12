@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
-2:I[7121,[],""]
-3:I[4581,[],""]
-:HL["/chess-studio/_next/static/css/286ab47fed9b4b6f.css","style"]
-:HL["/chess-studio/chess-pieces/b-n.png","image"]
-0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/chess-studio/_next/static/css/286ab47fed9b4b6f.css","precedence":"next"}]],["$","main",null,{"className":"lab app-shell","children":[["$","header",null,{"className":"lab-header","children":[["$","a",null,{"className":"brand","href":"/chess-studio/","children":[["$","span",null,{"className":"brand-mark","children":["$","img",null,{"alt":"","aria-hidden":"true","className":"brand-piece","draggable":false,"src":"/chess-studio/chess-pieces/b-n.png"}]}],["$","span",null,{"children":[["$","strong",null,{"children":"逆转棋局"}],["$","small",null,{"children":"POSITION LAB"}]]}]]}],["$","nav",null,{"aria-label":"训练导航","children":[["$","a",null,{"href":"/chess-studio/","children":"自由练习场"}],["$","a",null,{"aria-current":"page","href":"/chess-studio/practice/","children":"经典习题册"}],["$","a",null,{"href":"/chess-studio/challenge/","children":"有奖挑战"}]]}]]}],["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+2:I[3826,["462","static/chunks/462-c0a2adc5f65d9bfd.js","673","static/chunks/app/practice/layout-a0a06f9966d709ee.js"],"SiteHeader"]
+3:I[7121,[],""]
+4:I[4581,[],""]
+:HL["/chess-studio/_next/static/css/8ccbefe470592989.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/chess-studio/_next/static/css/8ccbefe470592989.css","precedence":"next"}]],["$","main",null,{"className":"app-shell","children":[["$","$L2",null,{"section":"practice"}],["$","div",null,{"className":"lab","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]}]]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RB49dDegUUyXVni6Vg7dn"}

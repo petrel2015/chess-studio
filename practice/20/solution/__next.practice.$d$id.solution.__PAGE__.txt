@@ -2,5 +2,5 @@
 2:I[6571,["798","static/chunks/798-478c2ba38963e770.js","178","static/chunks/app/practice/%5Bid%5D/solution/page-67a202dc539acff5.js"],"Solution"]
 3:I[484,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":20,"exercise":{"title":"双象交叉杀","level":"大师","goal":"弃后打开斜线，利用黑王身边的车和马完成双象将杀。","fen":"2kr4/1p1n4/2p5/4B3/4Q3/8/8/4KB2 w - - 0 1","line":["Qxc6+","bxc6","Ba6#"],"explanation":"白后吃 c6 的兵将军，迫使 b7 兵离开。白格象从 f1 到 a6，沿刚打开的斜线将军。另一象守住 b8 和 c7。黑车和黑马恰好堵死 d8、d7。"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":20,"exercise":{"title":"双象交叉杀","level":"大师","goal":"弃后打开斜线，利用黑王身边的车和马完成双象将杀。","fen":"2kr4/1p1n4/2p5/4B3/4Q3/8/8/4KB2 w - - 0 1","line":["Qxc6+","bxc6","Ba6#"],"explanation":"白后吃 c6 的兵将军，迫使 b7 兵离开。白格象从 f1 到 a6，沿刚打开的斜线将军。另一象守住 b8 和 c7。黑车和黑马恰好堵死 d8、d7。"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RB49dDegUUyXVni6Vg7dn"}
 5:null

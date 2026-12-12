@@ -2,5 +2,5 @@
 2:I[6571,["798","static/chunks/798-478c2ba38963e770.js","178","static/chunks/app/practice/%5Bid%5D/solution/page-67a202dc539acff5.js"],"Solution"]
 3:I[484,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":3,"exercise":{"title":"双车阶梯杀","level":"入门","goal":"留下封路的车，用另一辆车一步将死。","fen":"3k4/6R1/7R/8/8/8/8/K7 w - - 0 1","line":["Rh8#"],"explanation":"g7 的车封住第七横线，h6 的车越过它到 h8 将军。双车交替向前，后面的车始终守住退路。"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":3,"exercise":{"title":"双车阶梯杀","level":"入门","goal":"留下封路的车，用另一辆车一步将死。","fen":"3k4/6R1/7R/8/8/8/8/K7 w - - 0 1","line":["Rh8#"],"explanation":"g7 的车封住第七横线，h6 的车越过它到 h8 将军。双车交替向前，后面的车始终守住退路。"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RB49dDegUUyXVni6Vg7dn"}
 5:null

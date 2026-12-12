@@ -2,5 +2,5 @@
 2:I[6571,["798","static/chunks/798-478c2ba38963e770.js","178","static/chunks/app/practice/%5Bid%5D/solution/page-67a202dc539acff5.js"],"Solution"]
 3:I[484,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":8,"exercise":{"title":"兵的正方形","level":"进阶","goal":"沿斜线追向 a 兵，黑兵升后后立即吃掉它。","fen":"7k/8/8/p7/8/8/8/5K2 w - - 0 1","line":["Ke2","a4","Kd3","a3","Kc3","a2","Kb2","a1=Q+","Kxa1"],"alternate":[["Ke2","a4","Kd2","a3","Kc2","a2","Kb2","a1=Q+","Kxa1"]],"explanation":"从 a5 到 a1 画一条边，再向右补成正方形。白王第一步进入 e 线就追得上，走到 b2 后守住升变格，黑兵即使升后也只能和棋。"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":8,"exercise":{"title":"兵的正方形","level":"进阶","goal":"沿斜线追向 a 兵，黑兵升后后立即吃掉它。","fen":"7k/8/8/p7/8/8/8/5K2 w - - 0 1","line":["Ke2","a4","Kd3","a3","Kc3","a2","Kb2","a1=Q+","Kxa1"],"alternate":[["Ke2","a4","Kd2","a3","Kc2","a2","Kb2","a1=Q+","Kxa1"]],"explanation":"从 a5 到 a1 画一条边，再向右补成正方形。白王第一步进入 e 线就追得上，走到 b2 后守住升变格，黑兵即使升后也只能和棋。"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RB49dDegUUyXVni6Vg7dn"}
 5:null

@@ -2,5 +2,5 @@
 2:I[6571,["798","static/chunks/798-478c2ba38963e770.js","178","static/chunks/app/practice/%5Bid%5D/solution/page-67a202dc539acff5.js"],"Solution"]
 3:I[484,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":15,"exercise":{"title":"次升变的双攻","level":"高级","goal":"让兵在升变时同时攻击黑王与黑后，下一步吃后求和。","fen":"8/1q1P1k2/8/2K5/8/8/8/8 w - - 0 1","line":["d8=N+","Ke8","Nxb7"],"explanation":"在 d8 升马，恰好同时攻击 f7 和 b7。黑王避将后白马吃后，只剩王马对孤王，子力不足，和棋。"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":15,"exercise":{"title":"次升变的双攻","level":"高级","goal":"让兵在升变时同时攻击黑王与黑后，下一步吃后求和。","fen":"8/1q1P1k2/8/2K5/8/8/8/8 w - - 0 1","line":["d8=N+","Ke8","Nxb7"],"explanation":"在 d8 升马，恰好同时攻击 f7 和 b7。黑王避将后白马吃后，只剩王马对孤王，子力不足，和棋。"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RB49dDegUUyXVni6Vg7dn"}
 5:null

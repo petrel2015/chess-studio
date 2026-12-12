@@ -2,5 +2,5 @@
 2:I[859,["107","static/chunks/app/challenge/claim/page-cb66c4e661fe9f33.js"],"Claim"]
 3:I[484,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"vault":{"iv":"a25a63aa69bf4e52a47d0672","salt":"628acdaf527c3a76405da264524ec744e7ba2d5c240a263647d34a7644b5b95b","body":"2e5f0839dd4d3d01a7ad0410774324b0d90ce16461c073bcbb3813bd9220ecc95404"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"vault":{"iv":"a25a63aa69bf4e52a47d0672","salt":"628acdaf527c3a76405da264524ec744e7ba2d5c240a263647d34a7644b5b95b","body":"2e5f0839dd4d3d01a7ad0410774324b0d90ce16461c073bcbb3813bd9220ecc95404"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RB49dDegUUyXVni6Vg7dn"}
 5:null

@@ -2,5 +2,5 @@
 2:I[6025,["798","static/chunks/798-478c2ba38963e770.js","375","static/chunks/app/challenge/%5Bid%5D/win/page-f96cd4423563b4a7.js"],"Result"]
 3:I[484,[],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":6,"title":"直取胜局","fen":"6k1/R5P1/1p1K4/8/P2P4/8/2r5/8 w - - 3 49","won":true,"special":"38aa2b966a944819348999e8d744edef"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":6,"title":"直取胜局","fen":"6k1/R5P1/1p1K4/8/P2P4/8/2r5/8 w - - 3 49","won":true,"special":"38aa2b966a944819348999e8d744edef"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"RB49dDegUUyXVni6Vg7dn"}
 5:null
