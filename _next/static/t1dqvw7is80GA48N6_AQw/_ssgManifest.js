@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fchallenge\u002F[id]","\u002Fchallenge\u002F[id]\u002Flose","\u002Fchallenge\u002F[id]\u002Fwin","\u002Fpractice\u002F[id]","\u002Fpractice\u002F[id]\u002Fsolution"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

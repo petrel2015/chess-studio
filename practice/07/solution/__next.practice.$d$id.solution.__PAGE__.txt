@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[6571,["798","static/chunks/798-478c2ba38963e770.js","178","static/chunks/app/practice/%5Bid%5D/solution/page-67a202dc539acff5.js"],"Solution"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":7,"exercise":{"title":"对王守和","level":"进阶","goal":"白方少一兵。保持对王，最后回到 d1 解将。","fen":"8/8/8/3p4/3k4/8/4K3/8 w - - 0 1","line":["Kd2","Kc4","Kc2","d4","Kd2","d3","Kd1","Kc3","Kc1","d2+","Kd1"],"explanation":"让两王之间隔一格，黑王向左时也跟着向左。末尾黑兵带将到 d2，白王回到 d1。此时黑王若走到 d3，会把白王逼和。"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+5:null

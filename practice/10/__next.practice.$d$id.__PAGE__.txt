@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[8001,["798","static/chunks/798-478c2ba38963e770.js","8","static/chunks/8-6c18d5c7a172b0c4.js","1","static/chunks/1-bea3af4b29e6ff32.js","140","static/chunks/app/practice/%5Bid%5D/page-b8c8c529ff3b2352.js"],"Table"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":10,"data":{"title":"避开逼和","goal":"给黑王留一条退路，让白王经 c7、d7 护送兵升后。","fen":"k7/8/1KP5/8/8/8/8/8 w - - 0 1","line":["Kc7","Ka7","Kd7","Kb6","c7","Kb7","c8=Q+"]},"level":"进阶"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+5:null

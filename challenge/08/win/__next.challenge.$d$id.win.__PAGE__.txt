@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[6025,["798","static/chunks/798-478c2ba38963e770.js","375","static/chunks/app/challenge/%5Bid%5D/win/page-f96cd4423563b4a7.js"],"Result"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":8,"title":"棋高一色","fen":"1K6/1P1k4/8/8/8/8/r7/2R5 w - - 0 1","won":true}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+5:null

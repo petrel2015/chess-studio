@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[8001,["798","static/chunks/798-478c2ba38963e770.js","8","static/chunks/8-6c18d5c7a172b0c4.js","1","static/chunks/1-bea3af4b29e6ff32.js","206","static/chunks/app/challenge/%5Bid%5D/page-c154378b6e46172e.js"],"Table"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":7,"data":{"title":"孤王阅兵","goal":"执白，面对黑方的两辆车和八个兵，设法取胜。","fen":"r3k2r/2p5/5p2/3p4/6p1/pp2p3/7p/4K3 w - - 0 1"},"note":"a → h / ♟ (rank − 1) × 3 bit / ASCII / A=1 · Caesar − repeating · byte mod 256","stamp":"9fa24a38f2131e35e7436dbe7630f1e7"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+5:null

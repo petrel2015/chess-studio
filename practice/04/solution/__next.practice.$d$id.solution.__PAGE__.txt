@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[6571,["798","static/chunks/798-478c2ba38963e770.js","178","static/chunks/app/practice/%5Bid%5D/solution/page-67a202dc539acff5.js"],"Solution"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":4,"exercise":{"title":"底线突破","level":"入门","goal":"黑王被自己的兵挡住。连续将军，两步取胜。","fen":"r5k1/5ppp/8/8/8/8/4Q3/4R1K1 w - - 0 1","line":["Qe8+","Rxe8","Rxe8#"],"explanation":"白后先冲到 e8，引来黑车。后让出了 e 线，白车便能一路吃到 e8。黑王面前的三个兵堵住了所有出口。"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+5:null

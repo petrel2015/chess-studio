@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[8001,["798","static/chunks/798-478c2ba38963e770.js","8","static/chunks/8-6c18d5c7a172b0c4.js","1","static/chunks/1-bea3af4b29e6ff32.js","206","static/chunks/app/challenge/%5Bid%5D/page-c154378b6e46172e.js"],"Table"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":10,"data":{"title":"过时不候","goal":"两盘棋，都轮到白方。选出能一步将死黑王的一盘，并走出这一步。","fen":"8/7K/8/R4pPk/R7/8/8/8 w - f6 0 2","line":["gxf6#"],"limit":1},"twin":"8/7K/8/R4pPk/R7/8/8/8 w - - 0 2","note":"A black|B black|white mate · UCI / XOR SHA256[0:16]","stamp":"e258fe5ff2bd927dd5339f7bae1101d5"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+5:null

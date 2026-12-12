@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[6571,["798","static/chunks/798-478c2ba38963e770.js","178","static/chunks/app/practice/%5Bid%5D/solution/page-67a202dc539acff5.js"],"Solution"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":5,"exercise":{"title":"弃后闷杀","level":"入门","goal":"引黑车堵住自家国王的退路，再用马完成闷杀。","fen":"5r1k/6pp/7N/8/2Q5/8/8/K7 w - - 0 1","line":["Qg8+","Rxg8","Nf7#"],"explanation":"h6 的马守住 g8，黑王不能亲自吃后。黑车被迫吃后后，g8、g7 和 h7 都有黑子，白马跳到 f7 将军，黑王无路可走。"}}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+5:null

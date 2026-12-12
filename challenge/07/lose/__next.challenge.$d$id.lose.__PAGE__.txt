@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[6025,["798","static/chunks/798-478c2ba38963e770.js","654","static/chunks/app/challenge/%5Bid%5D/lose/page-f96cd4423563b4a7.js"],"Result"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":7,"title":"孤王阅兵","fen":"r3k2r/2p5/5p2/3p4/6p1/pp2p3/7p/4K3 w - - 0 1","won":false}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+5:null

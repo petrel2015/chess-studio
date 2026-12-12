@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[6025,["798","static/chunks/798-478c2ba38963e770.js","654","static/chunks/app/challenge/%5Bid%5D/lose/page-f96cd4423563b4a7.js"],"Result"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":11,"title":"落子有痕","fen":"rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1","won":false}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+5:null

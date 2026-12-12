@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[8001,["798","static/chunks/798-478c2ba38963e770.js","8","static/chunks/8-6c18d5c7a172b0c4.js","1","static/chunks/1-bea3af4b29e6ff32.js","140","static/chunks/app/practice/%5Bid%5D/page-b8c8c529ff3b2352.js"],"Table"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":16,"data":{"title":"雷蒂双重追赶","goal":"沿长斜线兼顾两翼，等黑王靠近 c 兵，再护送它与黑兵先后升后。","fen":"7K/8/k1P5/7p/8/8/8/8 w - - 0 1","line":["Kg7","h4","Kf6","Kb6","Ke5","h3","Kd6","h2","c7","h1=Q","c8=Q"]},"level":"大师"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+5:null

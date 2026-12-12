@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[8001,["798","static/chunks/798-478c2ba38963e770.js","8","static/chunks/8-6c18d5c7a172b0c4.js","1","static/chunks/1-bea3af4b29e6ff32.js","140","static/chunks/app/practice/%5Bid%5D/page-b8c8c529ff3b2352.js"],"Table"]
+3:I[484,[],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"id":14,"data":{"title":"马象杀王","goal":"从封角阶段开始。象经 a6 到 c8，马绕到 b4，最后由马将死。","fen":"1k6/3K4/8/1B1N4/8/8/8/8 w - - 0 1","line":["Ba6","Ka7","Bc8","Kb8","Nb4","Ka7","Kc7","Ka8","Bb7+","Ka7","Nc6#"]},"level":"高级"}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"t1dqvw7is80GA48N6_AQw"}
+5:null
